@@ -72,8 +72,8 @@ Do not put an IP allowlist on a key used by Zapier — Zapier calls from changin
 > courier delivers the product; the customer pays on delivery. Send only real customers who asked to order, with their
 > correct phone number. **Never send test, sample or fake orders — the account gets blocked.** Build and test Zaps
 > with a test key (`bsk_test_...`).
-> Live orders via the API need the `orders:write` scope and an account with at least 3 delivered orders (or approval
-> from support).
+> Live orders via the API need the `orders:write` scope, open to every partner account (up to 50 orders a day on a new account, 500
+> after 3 delivered orders).
 
 - **Link** — one of your tracking links (dropdown); it decides the offer and your payout.
 - **Customer Phone** — Uzbekistan mobile `+998XXXXXXXXX` (common formats are accepted).
